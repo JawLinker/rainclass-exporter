@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><style>
+body{font:14px/1.5 system-ui,sans-serif;width:330px;margin:16px;color:#172536}
+button{padding:8px 12px;margin:5px 5px 5px 0;cursor:pointer}select{width:100%;padding:6px}
+#status{white-space:pre-wrap;background:#f1f5f9;padding:10px;min-height:50px}
+small{color:#516276}
+</style><h3>题目打印助手</h3>
+<p>在雨课堂中登录，打开有“下一题”的作业页面，再选择题目所在区域。</p>
+<label>页面区域 <select id="frame"></select></label><br>
+<button id="pick">① 选择题目区域</button><button id="start">② 开始逐题读取</button><br>
+<button id="stop">停止并导出</button>
+<p><small>点①后回到网页，点击完整题目卡片；按住 Shift 点击可选上一级区域。程序遇到重复、空白或无法翻页时会停止并保存已抓到的内容。请勿选中整页。</small></p>
+<div id="status">准备中…</div><script src="popup.js"></script></html>
